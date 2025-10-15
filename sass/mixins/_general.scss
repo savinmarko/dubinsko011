@@ -1,0 +1,7 @@
+@function rem($px) {
+    @return calc($px / 16)+ rem;
+}
+@mixin after{
+    position: absolute;
+    display: block;
+}

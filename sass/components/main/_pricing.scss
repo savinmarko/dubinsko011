@@ -1,0 +1,26 @@
+.pricingTable {
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: rem(20) 0 rem(20) 0 !important;
+    thead {
+        th {
+            border-radius: 20px 0 20px 0px !important;
+            padding: rem(9);
+        }
+        background-color: $primaryColor;
+        color: white;
+    }
+    td {
+        padding: rem(7) !important;
+        //border-bottom:  1px dashed rgba(128, 128, 128, 0.603);
+
+    }
+    tr {
+        &:hover{
+            background-color:rgba(128, 128, 128, 0.085);
+        }
+    }
+    .servicePrice:nth-child(even) {
+        background-color:#f1f1f1;
+      }
+}

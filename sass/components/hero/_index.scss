@@ -1,0 +1,22 @@
+.hero {
+    height: 80vh;
+    border-radius: 0 0 0 rem(150);
+    background: linear-gradient(
+      -2deg,               // ugao dijagonale (podesi po potrebi)
+      $secondaryColor 0px,         // žuta boja (od dna levo 0px)
+      $secondaryColor 50px,       // žuta ide do 200px od dna leve ivice
+      $primaryColor 50px,       // tamnozelena počinje tačno tu
+      $primaryColor 100%         // i ide do kraja
+    );
+    color: white;
+    &_title {
+        font-size: clamp(2rem, 5vw + 1rem, 4rem);
+    }
+    @media (max-width: 565px){
+      border-radius: 0 0 0 rem(50);
+      background: $primaryColor;
+    }
+}
+.heroSmaller {
+  height: auto !important;
+}

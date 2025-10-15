@@ -1,0 +1,15 @@
+.btn-primary{
+    background-color: $secondaryColor !important;
+    color: black !important;
+    border: none !important;
+}
+.btn-secondary{
+    background-color: $primaryColorLighten !important;
+    color: rgb(255, 255, 255) !important;
+    border: none !important;
+}
+.hero {
+    .btn {
+        padding: rem(10);
+    }
+}

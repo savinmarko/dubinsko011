@@ -1,0 +1,9 @@
+//colors
+$primaryColor:#4A90E2;
+$primaryColorDarken: darken($primaryColor, 15%);
+$primaryColorLighten: lighten($primaryColor, 20%);
+$secondaryColor:#FDCB02;
+
+//sizes
+$navItemMargin: rem(15);
+$titleSize: calc(#{2rem} + #{1.5vw}); // ✅ ovo 100% radi u svim verzijama SCSS-a

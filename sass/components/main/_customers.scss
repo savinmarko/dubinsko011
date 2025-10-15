@@ -1,0 +1,19 @@
+#customers{
+  color: white !important;
+  h2{
+    font-weight: 600;
+    font-size: 1.7rem;
+  }
+  i{
+    font-size: 2rem;
+  }
+  .customers_commentar{
+    font-style: italic;
+  }
+  .stars{
+    i{
+      font-size: 1.3rem;
+      color: $secondaryColor;
+    }
+  }
+}
